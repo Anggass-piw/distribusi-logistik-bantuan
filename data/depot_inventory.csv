@@ -1,0 +1,5 @@
+depot,lat,lon,stock_rice_kg,stock_water_l,stock_medicine_kit,capacity_kg
+Gudang Jakarta,-6.2,106.85,7000,20000,60,5000
+Gudang Bandung,-6.9,107.6,9000,24000,80,5000
+Gudang Semarang,-7.0,110.4,6000,16000,45,4000
+Gudang Yogyakarta,-7.8,110.36,5000,14000,50,4000
