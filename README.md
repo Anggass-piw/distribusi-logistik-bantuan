@@ -1,6 +1,12 @@
 # distribusi-logistik-bantuan
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Transportasi%20%26%20Mobilitas-6366F1?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Optimasi distribusi bantuan bencana: alokasi stok depot ke kamp pengungsi dengan MILP, perencanaan rute VRP (nearest neighbour + 2-opt), dan laporan Markdown.
+
+![Preview distribusi-logistik-bantuan](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -37,3 +43,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
